@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Smash or Pass</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>🔥 Smash or Pass 😶‍🌫️</h1>
+
+    <div id="card-container">
+        <img id="card" src="{{ url_for('static', filename='img/' + images[0]) }}" draggable="true">
+    </div>
+
+    <div class="labels">
+        <span>👎 Pass</span>
+        <span>👍 Smash</span>
+    </div>
+
+    <script>
+        const images = {{ images | tojson }};
+    </script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
